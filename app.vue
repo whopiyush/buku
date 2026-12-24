@@ -2,7 +2,7 @@
 useHead({
   title: 'Buku',
   link: [
-    { rel: 'icon', type: 'image/svg', href: '/buku.svg' },
+    { rel: 'icon', type: 'image/svg+xml', href: '/buku.svg' },
   ],
 })
 </script>

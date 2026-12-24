@@ -1,34 +1,29 @@
-<div align = "center">
-    <img src = "https://raw.githack.com/officialpiyush/buku/main/.github/static/buku-header.png">
-    <hr>
-<a href="https://discord.gg/hWbb4Ee">
-<img src="https://img.shields.io/discord/543812119397924886?color=7289DA&label=Chat&logo=discord&style=for-the-badge" alt="Discord">
-</a>
-
-<a href="https://github.com/officialpiyush/buku">
-<img src="https://img.shields.io/github/stars/officialpiyush/buku?color=333&logo=github&style=for-the-badge" alt="Github stars">
-</a>
-<a href="https://github.com/officialpiyush/buku/blob/master/LICENSE">
-<img src="https://img.shields.io/github/license/officialpiyush/buku?color=6e5494&logo=github&style=for-the-badge" alt="License">
-</a>
-<hr>
-</div>
-
 # Buku
-Buku was a project I started after my fourth semester to learn and explore Vue 3. The idea was simple, a simple web interface to store and manage the digital copies of the books with ease.
-<br>
-Recently, Nuxt 3 was released, and like always, I wanted to try it. I was thinking about project ideas, when I came across my buku project, and I thought that I could port buku to Nuxt 3, and see how it goes. I thought it would also be a great addition to my [DevJournal blog series](https://blog.pycz.dev/series/dev-journals), which I recently started.
 
-# Status of the Project
-I had initially planned to complete the project in two days, but it just took me two days to figure out hosting (was trying to host nuxt 3 on edge, but ended up using serverless after two days of fails :) )
-<br>
-This project helped me to create my first PRs of the year into the VueJS ecosystem, but IMO, Nuxt 3 is quite new and the ecosystem is yet to develop, Since it's almost a week now since I started the project, I am putting this project on hold to work on another project. I would be back when some the underlying libraries the project uses, mature.
+Buku is a personal reading library built with Nuxt and Vue. Start with ten illustrated classics or import an unprotected PDF, EPUB or UTF-8 text file up to 50 MB. EPUB imports extract text in spine order and omit images and styling.
 
+## Reading and storage
 
-# Contributors
+Use the menu beside a title to edit metadata, add it to collections or mark it finished. In the reader, use the left and right arrows to turn pages and Escape to return. The bookmark button saves one page per book. Use Ctrl+K or Command+K to search.
 
-👤 **Piyush**
+Library metadata lives in localStorage and imported content lives in IndexedDB. Guest and Google profiles have independent libraries in each browser. Signing in does not upload books or sync devices. Keep original files backed up. Clearing site data deletes imports.
 
-- Author
-- Website: <https://pycz.dev/>
-- Github: [@officialpiyush](https://github.com/officialpiyush)
+## Development
+
+Use Node from `.nvmrc` and the pnpm 12 version in `package.json`.
+
+```sh
+nvm install
+pnpm install --frozen-lockfile
+pnpm dev
+```
+
+Run `pnpm test`, `pnpm lint` and `pnpm build` before deploying. Use `pnpm start` for a local production preview.
+
+Guest mode requires no Firebase credentials. For Google login, configure the Firebase web app in `nuxt.config.ts`, enable Google in Firebase Authentication and authorize the deployment domain. Server-side authentication requires VueFire Admin credentials in the server environment.
+
+## Books
+
+The complete source files in [public/books](public/books) are from [Project Gutenberg](https://www.gutenberg.org/). Filenames correspond to Gutenberg ebook numbers. Each file includes its original attribution and license. Check local copyright laws outside the United States.
+
+Created by [Piyush](https://pycz.dev/).

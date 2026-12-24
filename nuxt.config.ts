@@ -2,6 +2,7 @@ import type { BuildInfo } from './types'
 import process from 'node:process'
 
 export default defineNuxtConfig({
+  devtools: { enabled: false },
   modules: [
     '@vueuse/nuxt',
     '@unocss/nuxt',
