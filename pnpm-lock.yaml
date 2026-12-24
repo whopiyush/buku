@@ -184,7 +184,7 @@ settings:
 overrides:
   '@mapbox/node-pre-gyp@2.0.3>tar': ^8.0.2
   readdir-glob@3.0.0>minimatch: ^11.0.8
-  micromark-extension-math@3.1.0>katex: ^0.18.2
+  micromark-extension-math@3.1.0>katex: ^0.19.0
 
 packageExtensionsChecksum: sha256-Rw1RA1/sAFZzOSOh3G7CICRBGpo0lmtf6zoOrACuNw4=
 
@@ -4212,8 +4212,8 @@ packages:
   jws@4.0.1:
     resolution: {integrity: sha512-EKI/M/yqPncGUUh44xz0PxSidXFr/+r0pA70+gIYhjv+et7yxM+s29Y+VGDkovRofQem0fs7Uvf4+YmAdyRduA==}
 
-  katex@0.18.10:
-    resolution: {integrity: sha512-/B6p9eY9DX7aHBfpkHdpirDTZ5QH9xTwL9y837PWuzuv41O5jFdqNQwVQEQsimY0/iVNkwBY4+4hMfhQ7d4Dbw==}
+  katex@0.19.1:
+    resolution: {integrity: sha512-jG8uKntjSEcm2EpQOh0XturpPuuC9r3Sq5HLHdsFdWZT27E672SF19QEi+of0/YeOy15lDgRhKvr5614uRrEfA==}
     hasBin: true
 
   keyv@5.6.0:
@@ -10387,7 +10387,7 @@ snapshots:
       jwa: 2.0.2
       safe-buffer: 5.2.1
 
-  katex@0.18.10:
+  katex@0.19.1:
     dependencies:
       commander: 15.1.0
 
@@ -10793,7 +10793,7 @@ snapshots:
     dependencies:
       '@types/katex': 0.16.8
       devlop: 1.1.0
-      katex: 0.18.10
+      katex: 0.19.1
       micromark-factory-space: 2.1.0
       micromark-util-character: 2.1.1
       micromark-util-symbol: 2.0.1
