@@ -1,10 +1,11 @@
 <script setup lang="ts">
 import { signOut as firebaseSignOut } from 'firebase/auth'
+
 const router = useRouter()
 const auth = useFirebaseAuth()!
 const user = useCurrentUser()
 
-const signOut = async () => {
+async function signOut() {
   await firebaseSignOut(auth)
   await router.push('/')
 }

@@ -1,12 +1,5 @@
 <script setup lang="ts">
-import { signOut as firebaseSignOut } from 'firebase/auth'
-const auth = useFirebaseAuth()!
-const user = useCurrentUser()
 const { currentRoute } = useRouter()
-
-const userName = computed(() => user.value?.displayName?.split(' ')[0] ?? 'User')
-
-const signOut = () => firebaseSignOut(auth)
 </script>
 
 <template>

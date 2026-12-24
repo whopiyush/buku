@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls'
 import * as THREE from 'three'
+import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
 
 const loading = ref(true)
 const req = ref<number | null>(null)
@@ -11,7 +11,7 @@ function easeOutCirc(x: number) {
   return Math.sqrt(1 - (x - 1) ** 4)
 }
 
-const onResize = () => {
+function onResize() {
   const container = containerRef.value
   const renderer = rendererRef.value
 
@@ -24,7 +24,7 @@ const onResize = () => {
   renderer.setPixelRatio(window.devicePixelRatio)
 }
 
-const displayDog = () => {
+function displayDog() {
   const container = containerRef.value
 
   if (container) {
@@ -37,7 +37,7 @@ const displayDog = () => {
     })
     renderer.setPixelRatio(window.devicePixelRatio)
     renderer.setSize(containerWidth, containerHeight)
-    renderer.outputEncoding = THREE.sRGBEncoding
+    renderer.outputColorSpace = THREE.SRGBColorSpace
     containerRef.value?.appendChild(renderer.domElement)
     rendererRef.value = renderer
 
@@ -70,7 +70,9 @@ const displayDog = () => {
     let frame = 0
     const animate = () => {
       req.value = requestAnimationFrame(animate)
-      frame = frame <= 140 ? frame + 1 : frame
+      frame = frame <= 140
+        ? frame + 1
+        : frame
 
       if (frame <= 140) {
         const p = initialCameraPosition

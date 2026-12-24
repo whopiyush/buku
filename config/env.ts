@@ -1,5 +1,6 @@
 // ELK: MIT License
-import Git from 'simple-git'
+import process from 'node:process'
+import { simpleGit } from 'simple-git'
 import { isDevelopment } from 'std-env'
 
 export { version } from '../package.json'
@@ -25,14 +26,14 @@ export const gitBranch = process.env.VERCEL_GIT_COMMIT_REF
  */
 export const isPreview = isPR || ['preview', 'development'].includes(process.env.VERCEL_ENV || '')
 
-const git = Git()
-export const getGitInfo = async () => {
+const git = simpleGit()
+export async function getGitInfo() {
   const branch = gitBranch || await git.revparse(['--abbrev-ref', 'HEAD'])
   const commit = await git.revparse(['HEAD'])
   return { branch, commit }
 }
 
-export const getEnv = async () => {
+export async function getEnv() {
   const { commit, branch } = await getGitInfo()
   const env = isDevelopment
     ? 'dev'

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import LoginButton from './buttons/LoginButton.vue'
+
 const user = useCurrentUser()
 </script>
 

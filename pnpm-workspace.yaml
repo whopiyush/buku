@@ -1,0 +1,15 @@
+shamefullyHoist: true
+
+# typescript-eslint still requires the TypeScript 6 compiler API.
+packageExtensions:
+  '@antfu/eslint-config@10':
+    dependencies:
+      typescript: ^6.0.3
+      "@typescript-eslint/typescript-estree": ^8.77.0
+      "@typescript-eslint/utils": ^8.77.0
+
+allowBuilds:
+  '@firebase/util': true
+  esbuild: true
+  protobufjs: true
+  vue-demi: true

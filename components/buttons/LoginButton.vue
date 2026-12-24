@@ -1,8 +1,9 @@
 <script setup lang="ts">
-import { GoogleAuthProvider, signInWithPopup, signOut } from 'firebase/auth'
+import { GoogleAuthProvider, signInWithPopup } from 'firebase/auth'
+
 const auth = useFirebaseAuth()!
 
-const signIn = async () => {
+async function signIn() {
   const provider = new GoogleAuthProvider()
   await signInWithPopup(auth, provider)
 }

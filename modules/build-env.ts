@@ -1,6 +1,6 @@
+import type { BuildInfo } from '~/types'
 import { defineNuxtModule } from '@nuxt/kit'
 import { getEnv, version } from '../config/env'
-import type { BuildInfo } from '~/types'
 
 export default defineNuxtModule({
   meta: {
