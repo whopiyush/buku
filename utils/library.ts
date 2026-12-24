@@ -10,6 +10,9 @@ export interface Book {
   lastRead: number
   finished: boolean
   bookmark?: number
+  textLength?: number
+  readingOffset?: number
+  bookmarkOffset?: number
   imported?: boolean
   cover?: string
 }

@@ -4,7 +4,7 @@ Buku is a personal reading library built with Nuxt and Vue. Start with ten illus
 
 ## Reading and storage
 
-Use the menu beside a title to edit metadata, add it to collections or mark it finished. In the reader, use the left and right arrows to turn pages and Escape to return. The bookmark button saves one page per book. Use Ctrl+K or Command+K to search.
+Use the menu beside a title to edit metadata, add it to collections or mark it finished. Swipe up or scroll to advance by passage. Use the book icon to switch to pages. Bundled books open at the story, with front matter available by scrolling back. PDFs retain their original pages. Arrow keys advance or go back and Escape returns to the library. The bookmark button saves one place per book. Use Ctrl+K or Command+K to search.
 
 Library metadata lives in localStorage and imported content lives in IndexedDB. Guest and Google profiles have independent libraries in each browser. Signing in does not upload books or sync devices. Keep original files backed up. Clearing site data deletes imports.
 

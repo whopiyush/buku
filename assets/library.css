@@ -887,3 +887,24 @@ body:has(.locked) {
     transition: none !important;
   }
 }
+.reader .mode {
+  color: var(--forest);
+  background: var(--tint);
+}
+.reader footer input {
+  min-width: 24px;
+  flex-shrink: 1;
+}
+.reader footer span, .reader footer button {
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 460px) {
+  .reader header, .reader footer {
+    padding: 10px 12px;
+    gap: 4px;
+  }
+  .reader header .row, .reader footer button.row { gap: 4px; }
+  .reader footer input { flex: 1; width: 0; }
+}

@@ -57,9 +57,12 @@ const results = computed(() => {
 const highlights = computed(() => books.value.filter(b => !b.finished).sort((a, b) => b.lastRead - a.lastRead || Number(b.id === '64317') - Number(a.id === '64317')))
 const hero = computed(() => highlights.value[slide.value] || highlights.value[0])
 function progress(b: Book) {
-  return b.finished
-    ? 100
-    : Math.min(99, Math.round((b.page - 1) / Math.max(b.pages, 1) * 100))
+  if (b.finished)
+    return 100
+  const fraction = b.textLength && b.readingOffset !== undefined
+    ? b.readingOffset / b.textLength
+    : (b.page - 1) / Math.max(b.pages, 1)
+  return Math.min(99, Math.round(fraction * 100))
 }
 function go(section = 'All books', folder = '') {
   screen.value = section
