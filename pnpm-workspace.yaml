@@ -13,3 +13,11 @@ allowBuilds:
   esbuild: true
   protobufjs: true
   vue-demi: true
+
+# Remove these overrides once the parent packages require patched versions.
+overrides:
+  # Nitro uses node-pre-gyp through @vercel/nft for binary path lookup only.
+  # Recheck stream compatibility if using node-pre-gyp's install CLI.
+  '@mapbox/node-pre-gyp@2.0.3>tar': ^8.0.2
+  'readdir-glob@3.0.0>minimatch': ^11.0.8
+  'micromark-extension-math@3.1.0>katex': ^0.18.2
